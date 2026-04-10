@@ -244,7 +244,7 @@ section {
     transform: rotate(calc(360deg / 4 * var(--i)));
     transform-origin: 384px;
     background: var(--bg-color);
-    padding: 13px 0;
+    padding: 10px 0;
 }
 
 .home .profession-box .profession:nth-child(1) i {
@@ -307,7 +307,7 @@ span {
 }
 
 .about-img img {
-    width: 40vw;
+    width: 25vw;
 }
 
 .heading {
@@ -341,7 +341,7 @@ span {
 .services .services-container {
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
     flex-wrap: wrap;
     gap: 2rem;
 }
@@ -394,7 +394,7 @@ span {
 .portfolio .portfolio-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    align-items: center;
+    align-items: stretch;
     gap: 2.5rem;
 }
 
